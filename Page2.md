@@ -13,8 +13,10 @@ Cargar datos de prueba básicos
 Otros comandos útiles
 
 Limpiar cache:
+
 4. $ php app/console cache:clear --env=prod
 
 Actualizar estructura de tablas sin afectar a los datos
+
 5. $ php app/console doctrine:schema:update --force
 
