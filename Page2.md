@@ -4,17 +4,17 @@ Crear base de datos y configurar parametros en parameters.yml
 Instalar dependencias
 Crear estructura de tablas
 Cargar datos de prueba básicos
-$ composer install
+1. $ composer install
 
-$ php app/console doctrine:schema:create
+2. $ php app/console doctrine:schema:create
 
-$ php app/console doctrine:fixtures:load --fixtures=app/Resources
+3. $ php app/console doctrine:fixtures:load --fixtures=app/Resources
 
 Otros comandos útiles
 
 Limpiar cache:
-$ php app/console cache:clear --env=prod
+4. $ php app/console cache:clear --env=prod
 
 Actualizar estructura de tablas sin afectar a los datos
-$ php app/console doctrine:schema:update --force
+5. $ php app/console doctrine:schema:update --force
 
